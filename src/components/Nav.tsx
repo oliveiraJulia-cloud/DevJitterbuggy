@@ -6,7 +6,6 @@ type Props = {
 }
 
 const links = [
-  { to: '/', label: 'Home' },
   { to: '/servicos', label: 'Serviços' },
   { to: '/projetos', label: 'Projetos' },
   { to: '/sobre-mim', label: 'Sobre mim' },
