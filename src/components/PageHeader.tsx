@@ -14,8 +14,9 @@ function PageHeader({ onToggleTheme }: Props) {
       <Link to="/" className={styles.logoLink} aria-label="Voltar para a Home">
         <Logo />
       </Link>
-      <ThemeButton iconOnly onToggle={onToggleTheme} />
-      <Nav compact />
+      <Nav compact>
+        <ThemeButton iconOnly onToggle={onToggleTheme} />
+      </Nav>
     </header>
   )
 }

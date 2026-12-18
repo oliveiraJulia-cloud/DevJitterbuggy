@@ -1,8 +1,10 @@
+import type { ReactNode } from 'react'
 import { NavLink } from 'react-router-dom'
 import styles from './Nav.module.css'
 
 type Props = {
   compact?: boolean
+  children?: ReactNode
 }
 
 const links = [
@@ -12,7 +14,7 @@ const links = [
   { to: '/contato', label: 'Contato' },
 ]
 
-function Nav({ compact = false }: Props) {
+function Nav({ compact = false, children }: Props) {
   return (
     <nav className={compact ? `${styles.nav} ${styles.compact}` : styles.nav}>
       {links.map((link) => (
@@ -27,6 +29,7 @@ function Nav({ compact = false }: Props) {
           {link.label}
         </NavLink>
       ))}
+      {children}
     </nav>
   )
 }

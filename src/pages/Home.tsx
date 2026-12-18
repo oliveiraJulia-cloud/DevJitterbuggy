@@ -12,8 +12,9 @@ function Home({ onToggleTheme }: Props) {
     <main className={styles.page}>
       <Wordmark />
       <p className={styles.welcome}>Bem-vindo</p>
-      <Nav />
-      <ThemeButton onToggle={onToggleTheme} />
+      <Nav>
+        <ThemeButton iconOnly onToggle={onToggleTheme} />
+      </Nav>
     </main>
   )
 }

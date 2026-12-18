@@ -2,6 +2,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: center;
   gap: 16px;
 }
 
@@ -16,8 +17,9 @@
 .link:hover {
   background: var(--color-accent);
   color: var(--color-on-accent);
+}
 
-  .compact {
+.compact {
   gap: 12px;
 }
 
@@ -29,5 +31,4 @@
 .compact .active {
   background: var(--color-accent);
   color: var(--color-on-accent);
-}
 }
